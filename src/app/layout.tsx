@@ -23,7 +23,8 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     type: "website",
-    url: SITE_CONFIG.url,
+    // Resolve each shared link against its own path on the public host.
+    url: "./",
     siteName: SITE_CONFIG.name,
     title: SITE_CONFIG.name,
     description: SITE_CONFIG.description,
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
   },
   robots: { index: true, follow: true },
-  alternates: { canonical: "/" },
+  alternates: { canonical: "./" },
 };
 
 /**

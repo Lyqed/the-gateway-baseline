@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
   tagline: "An open conformance standard for LLM gateways",
   description:
     "An open baseline for attribution in AI: connect requests to applications, teams and people across identity, controls, usage records and provider billing. Nine falsifiable checks, three evidence classes, every gateway scored against public evidence.",
-  url: "https://thegatewaybaseline.com",
+  url: "https://thegatewaybaseline.vercel.app",
   locale: "en",
 } as const;
 
